@@ -44,6 +44,7 @@ AI apps for generating short video clips from text or images.
 
 - **[VIBE](https://www.vibeclips.ai)** — AI video generator for short clips. Text-to-video and image-to-video in your pocket. [iOS](https://apps.apple.com/app/id6449935919) · [Android](https://play.google.com/store/apps/details?id=com.rocketdigitals.aivideogenerator)
 - **[AI Video Generator](https://www.vibeaiapp.com)** — AI video generator using Seedance 2.0, Sora 2, Veo 3.1, Kling AI, Happy Horse, Hailuo and more!
+- **[AceData](https://studio.acedata.cloud/)** — Generate short clips from text or reference images on iOS and Android, with metered generation. [iOS](https://apps.apple.com/app/id6772432921) · [Android](https://play.google.com/store/apps/details?id=com.acedatacloud.nexior)
 
 ## Music Generation
 
